@@ -2,6 +2,15 @@
   "name": "dcr-website",
   "compatibility_date": "2026-12-09",
   "assets": {
-    "directory": "./public"
-  }
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": true
+  },
+  "main": "worker.js",
+  "r2_buckets": [
+    {
+      "binding": "MEDIA",
+      "bucket_name": "dcr-media"
+    }
+  ]
 }
